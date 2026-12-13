@@ -1,0 +1,5 @@
+httpx>=0.28,<1
+playwright>=1.58,<2
+rich>=14,<16
+cryptography>=44,<52
+pywin32>=306; sys_platform == "win32"

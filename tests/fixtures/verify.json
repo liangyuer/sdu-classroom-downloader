@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "data": {
+    "verify": true,
+    "vodEnable": 1,
+    "liveEnable": 0
+  }
+}

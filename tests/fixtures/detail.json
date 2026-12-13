@@ -1,0 +1,33 @@
+{
+  "synthetic": true,
+  "data": {
+    "id": 902,
+    "teclId": 801,
+    "courName": "示例第二讲",
+    "subjId": 401,
+    "letiId": 501,
+    "tecCode": [
+      "synthetic"
+    ],
+    "courseVodViewList": [
+      {
+        "courId": 902,
+        "url": "https://example.invalid/example-1.mp4",
+        "viewNum": 1,
+        "vodId": 601
+      },
+      {
+        "courId": 902,
+        "url": "https://example.invalid/example-3.mp4",
+        "viewNum": 3,
+        "vodId": 603
+      },
+      {
+        "courId": 902,
+        "url": "https://example.invalid/example-5.mp4",
+        "viewNum": 5,
+        "vodId": 605
+      }
+    ]
+  }
+}

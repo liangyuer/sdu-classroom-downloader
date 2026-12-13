@@ -1,0 +1,8 @@
+[sdu_vod]
+# 默认使用当前用户的本机应用数据目录，一般无需设置 home。
+output = "downloads"
+channel = "chrome" # chrome / msedge / chromium
+concurrency = 1    # 1–4
+retries = 3
+ffmpeg = "ffmpeg"
+ffprobe = "ffprobe"

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sdu-classroom-downloader"
+version = "0.1.0"
+description = "山东大学威海科达课堂回放：CAS 会话诊断及下载 CLI"
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.28,<1", "playwright>=1.58,<2", "rich>=14,<16", "cryptography>=44,<52", "pywin32>=306; sys_platform == 'win32'"]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+sdu-vod = "sdu_vod.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sdu_vod*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

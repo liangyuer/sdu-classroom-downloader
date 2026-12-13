@@ -1,0 +1,24 @@
+{
+  "synthetic": true,
+  "data": {
+    "rowCount": 2,
+    "records": [
+      {
+        "id": 901,
+        "teclId": 801,
+        "subjName": "合成课程",
+        "teclName": "示例班",
+        "courBeginTime": "2099-05-01 09:00:00",
+        "courEndTime": "2099-05-01 09:20:00"
+      },
+      {
+        "id": 902,
+        "teclId": 801,
+        "subjName": "合成课程",
+        "teclName": "示例班",
+        "courBeginTime": "2099-05-02 09:00:00",
+        "courEndTime": "2099-05-02 09:20:00"
+      }
+    ]
+  }
+}
